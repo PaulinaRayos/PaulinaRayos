@@ -31,5 +31,5 @@ An impact-driven Software Engineer and Full-Stack Developer specializing in dist
 
 ## 📬 Connect With Me
 
-- **LinkedIn:** [linkedin.com/in/paulina-rodriguez-rayos](https://www.linkedin.com) *(Agrega tu enlace real)*
+- **LinkedIn:** [linkedin.com/in/paulinarayos](https://www.linkedin.com) 
 - **Professional Email:** [paulinarrayos@gmail.com](mailto:paulinarrayos@gmail.com)
