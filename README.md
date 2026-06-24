@@ -31,5 +31,5 @@ An impact-driven Software Engineer and Full-Stack Developer specializing in dist
 
 ## 📬 Connect With Me
 
-- **LinkedIn:** [linkedin.com/in/paulinarayos](https://www.linkedin.com) 
+- **LinkedIn:** [linkedin.com/in/paulinarayos](https://www.linkedin.com/in/paulinarayos/) 
 - **Professional Email:** [paulinarrayos@gmail.com](mailto:paulinarrayos@gmail.com)
